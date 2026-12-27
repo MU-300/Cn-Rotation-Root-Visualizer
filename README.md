@@ -27,6 +27,8 @@
 | **`BC₄` (8-cell)** | 4次元立方体（16頂点・32辺） | 2重の八角形・正方形ベースの対称投影 | ![BC4](images/bc4.png) |
 | **`D₄` (16-cell / 24-cell)** | 4次元十字多面体（8頂点）や正24胞体（24頂点） | 正八角形＋対角線／二重四角形のクロス対称 | ![D4](images/d4.png) |
 
+
+
 ## License & Contact
 * **License**: CC0 1.0 Universal (Public Domain)
 * **Contact**: 技術的なご質問・ご指摘は **GitHub Issues** 経由でお願いします。
