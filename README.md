@@ -14,7 +14,7 @@
 
 ### インタラクティブ・ビジュアライザー
 
-* **起動リンク**：[`600cell_cn_rotation_g2.html`](https://mu-300.github.io/Cn-Rotation-Root-Visualizer/600cell_cn_rotation_g2.html)（ブラウザ上で直接実行・操作可能）
+* **起動リンク**：[ビジュアライザーを起動（600cell_cn_rotation_g2.html）](https://mu-300.github.io/Cn-Rotation-Root-Visualizer/600cell_cn_rotation_g2.html)（ブラウザ上で直接実行・操作可能）
 
 ※各ボタンの詳しい操作方法は、下の「ビジュアライザーの操作方法」セクションを参照。
 
