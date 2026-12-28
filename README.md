@@ -1,6 +1,16 @@
 # 4D Polytope & Root System Visualizer: 600-Cell (H₄) における離散 Cₙ 回転とルート系対称性の検証
+* **Author / 著者:** Moriaki Mizuno (`MU-300`)
+* **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
+* [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+* **Disclaimer / 免責事項（無保証）：**  
+> This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
+> 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
 
-本リポジトリは、4次元正600胞体（  $H_4$ ：120頂点・720辺）の離散回転（  $C_n$ ステップ）から、内部に潜む **$G_2$ 対称性（30°ずれの二重正六角形・12方向）** を自動検出し、視覚的に確認・保存するためのインタラクティブ・ビジュアライザー（`600cell_cn_rotation_g2.html`）と、その検証プロセスをまとめたものです。
+本リポジトリは、4次元正600胞体（ $H_4$：120頂点・720辺）をはじめとする多胞体・3次元ルート系（ $D_3$ 立方八面体・星型八面体 `Stella`）を対象に、連続時間ではなく巡回群 $C_n$ による離散回転ステップ（フレームレート）を進行パラメーターとして走査し、内部に潜む各ルート系対称性（ $G_2, A_2, A_4/H_3, BC_4, D_4, F_4$）を自動検出・発光表示するインタラクティブ・ビジュアライザー（`600cell_cn_rotation_g2.html`）と、その検証プロセスをまとめたものである。
+
+### Scope & Boundaries（前提条件）
+* 本ツールは物理単位や計量（長さ・連続時間）を仮定せず、巡回群 $C_n$ による離散角度ステップとルート系の無次元な対称性（角度比・配置構造）のみを可視化する。
+* 理論体系の公理・定義の詳細は、親リポジトリ（Principal Ideal Cosmology）を参照。
 
 ## インタラクティブ・ビジュアライザー
 ### `600cell_cn_rotation_g2.html`
