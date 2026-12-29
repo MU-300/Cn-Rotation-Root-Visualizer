@@ -74,11 +74,11 @@ Detects regular polygon rings and symmetric structures on the 2D projection plan
 
 | Root System | Symmetry Structure | Highlight Color | Preview |
 | :--- | :--- | :--- | :---: |
-| **`G₂`** | Double hexagon (12 directions, $30^\circ$ offset, $1:\sqrt{3}$ ratio) | Gold + Cyan | *(image)* |
-| **`A₂`** | Single regular hexagon (6 directions, $60^\circ$ spacing) | Emerald Green | *(image)* |
+| **`G₂`** | Double hexagon (12 directions, $30^\circ$ offset, $1:\sqrt{3}$ ratio) | Gold + Cyan | ![G2](images/600cell_G2_n8_step0.png) |
+| **`A₂`** | Single regular hexagon (6 directions, $60^\circ$ spacing) | Emerald Green | ![A2](images/600cell_A2_n8_step0.png) |
 | **`A₄` / `H₃`** | Regular pentagon / pentagram (5 directions, $72^\circ$ spacing) | Violet (golden ratio $\phi$) | ![A4](images/H4_A4_n5_step0_1.png) |
-| **`BC₄`** | Regular octagon (8 directions, with diagonals) | Pink | *(image)* |
-| **`D₄`** | Square / diamond cross (4 directions, with diagonals) | Orange | *(image)* |
+| **`BC₄`** | Regular octagon (8 directions, with diagonals) | Pink | ![BC4](images/600cell_BC4_n8_step0.png)|
+| **`D₄`** | Square / diamond cross (4 directions, with diagonals) | Orange | ![D4](images/600cell_D4_n8_step4.png) |
 | **`F₄`** | Regular dodecagon (12 directions, $30^\circ$ spacing) | Aqua Blue | ![F4](images/H4_F4_n12_step0.png) |
 
 ### License & Contact
