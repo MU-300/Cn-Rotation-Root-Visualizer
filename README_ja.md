@@ -147,11 +147,13 @@ glow による切り取り表示は、理論体系の公理をそのまま画面
   * `D₃` 時：**`Gold Highlight (All 12 D₃ Roots)`** — 12個の D₃ ルート頂点をゴールドで強調表示する。
   * `Stella` 時：**`Split Dual Tetrahedra (Gold / Cyan)`** — 2つの双対な正四面体をゴールドとシアンで色分けする。
 * **`Circular Mask (MU-300 Icon Style)`**：描画領域を円形にマスクする表示モード。アイコンや比較図の切り出しに使用する。
+>  **補足** ：3次元モデル（`D₃ (Cubo)` および `Stella`）は、4次元 `H₄` に比べ頂点数が少なく（12頂点・8頂点）、  $C_n$ 離散回転の挙動や双対構造を比較確認するためのリファレンスとして収録している。
 
 </details>
-> **補足**：3次元モデル（`D₃ (Cubo)` および `Stella`）は、4次元 `H₄` に比べ頂点数が少なく（12頂点・8頂点）、 $C_n$ 離散回転の挙動や双対構造を比較確認するためのリファレンスとして収録している。
+
+
 ## License & Contact
-* **License**: CC0 1.0 Universal (Public Domain)
-* **Contact**: 技術的なご質問・ご指摘は **GitHub Issues** 経由でお願いします。
+* **License** : CC0 1.0 Universal (Public Domain)
+* **Contact** : 技術的なご質問・ご指摘は  **GitHub Issues**  経由でお願いします。
 
 [🇺🇸 English README](README.md) | 🇯🇵 日本語 (Current)
