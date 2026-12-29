@@ -97,3 +97,4 @@
 * **License**: CC0 1.0 Universal (Public Domain)
 * **Contact**: 技術的なご質問・ご指摘は **GitHub Issues** 経由でお願いします。
 
+[🇺🇸 English README](README.md) | 🇯🇵 日本語 (Current)
