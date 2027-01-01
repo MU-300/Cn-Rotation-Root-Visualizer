@@ -36,6 +36,7 @@ Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vert
         │
         └── F₄ → A₄ (Structure Side)
             └── Landing in phenomenal structure (5-fold symmetry, matter / molecular structure, etc.)
+```
 ---
 
 ### Scope & Boundaries
