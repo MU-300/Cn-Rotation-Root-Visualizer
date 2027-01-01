@@ -6,12 +6,75 @@
 > This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
 > 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
 
-本リポジトリは、下記ツリーで示す本体系の全体構造のうち、【軸（$D_4$）および観測点（$G_2$：八元数の自己同型による起点）】 を担うものである。具体的には、4次元正600胞体（ $H_4$：120頂点・720辺）をはじめとする多胞体・3次元ルート系（ $D_3$ 立方八面体・星型八面体 Stella）を対象に、連続時間ではなく巡回群 $C_n$ による離散回転ステップ（フレームレート）を進行パラメーターとして走査し、内部に潜む各ルート系対称性（ $G_2, A_2, A_4 / H_3, BC_4, D_4, F_4$）を自動検出・発光表示するインタラクティブ・ビジュアライザー（600cell_cn_rotation_g2.html）と、その検証プロセスをまとめたものである。
+本リポジトリは、下記ツリーで示す本体系の全体構造のうち、【軸（ $D_4$）および観測点（ $G_2$：八元数の自己同型による起点）】 を担うものである。具体的には、4次元正600胞体（ $H_4$：120頂点・720辺）をはじめとする多胞体・3次元ルート系（ $D_3$ 立方八面体・星型八面体 Stella）を対象に、連続時間ではなく巡回群 $C_n$ による離散回転ステップ（フレームレート）を進行パラメーターとして走査し、内部に潜む各ルート系対称性（ $G_2, A_2, A_4 / H_3, BC_4, D_4, F_4$）を自動検出・発光表示するインタラクティブ・ビジュアライザー（600cell_cn_rotation_g2.html）と、その検証プロセスをまとめたものである。
+
+## Architecture Tree / 全体構造
+
+```text
+[Global Skeletal Structure]
+Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vertices)
+│
+├── Orthogonal Projection & Decomposition (P₁ + P₂ = 1, P₁P₂ = 0)
+│
+├── [P₁ Side] 600-cell H₄ (120 vertices / Base scale × 1)
+│   └── 24-cell [F₄ / D₄] × 5 sets
+│
+└── [P₂ Side] 600-cell H₄ (120 vertices / Golden ratio scale × φ)
+    └── 24-cell [F₄ / D₄] × 5 sets
+
+        │
+        ▼ [Axis] Common hinge unifying both sides (P₁ / P₂)
+        D₄ (Triality: symmetry axis folding three directions equally)
+        │
+        ▼ [Observation Point] Metric-free cutout window (Cn-Rotation-Root-Visualizer)
+        G₂ (30°-offset double hexagon: minimal window where phase difference appears purely via angle / origin via octonionic automorphism Aut(𝕆))
+        │
+        ▼ [Phenomenological Side] Projection descent & discrete Cₙ convergence (Cn-Slit-Scattering-Visualizer, etc.)
+        ├── P₁ Only (1-Node / Spatial Side)
+        │   └── Single-slit diffraction (convergence to sinc²), classical / 1-node bound |S| ≤ 2
+        │
+        ├── P₁ & P₂ Interference (2-Node / Correlation Side)
+        │   └── Projection descent of interference; CHSH violation via phase coherence (2 < |S| ≤ 2√2)
+        │
+        └── F₄ → A₄ (Structure Side)
+            └── Landing in phenomenal structure (5-fold symmetry, matter / molecular structure, etc.)
+
+
+## 全体構造
+
+【全体骨格構造】
+八元数の整数系: 0-integers（オクタヴィアン / E₈ ゴセット格子・240個）
+│
+├── 直交射影・分解 (P₁ + P₂ = 1, P₁P₂ = 0)
+│
+├── [P₁ 側] 正600胞体 H₄（120頂点 / 基準スケール × 1）
+│   └── 24-cell [F₄ / D₄] × 5 組み
+│
+└── [P₂ 側] 正600胞体 H₄（120頂点 / 黄金比スケール × φ）
+    └── 24-cell [F₄ / D₄] × 5 組み
+
+        │
+        ▼ 【軸】両側（P₁ / P₂）を束ねる共通の蝶番
+        D₄（トライアリティ：3方向を対等に折り畳む対称軸）
+        │
+        ▼ 【観測点】 計量なしの切り出し窓 (Cn-Rotation-Root-Visualizer)
+        G₂ (30°ずれた二重六角形：位相差が角度だけで現れる最小の窓 / 八元数の自己同型Aut(𝕆)による起点)
+        │
+        ▼ 【現象側】射影降下と離散フレーム Cₙ の収束（Cn-Slit-Scattering-Visualizer 等）
+        ├── P₁ 単独（1ノード / 空間側）
+        │   └── 単スリット回折（sinc² 型への収束）、古典／1ノード上限 |S| ≤ 2
+        │
+        ├── P₁ と P₂ の干渉（2ノード / 相関側）
+        │   └── 干渉の射影降下、位相コヒーレンスによる CHSH 破れ（2 < |S| ≤ 2√2）
+        │
+        └── F₄ → A₄（構造・形態側）
+            └── 現象の「形」（5回対称・物質／分子構造等）への着地
+```
 
 ### Scope & Boundaries（前提条件）
 * 本ツールは物理単位や計量（長さ・連続時間）を仮定せず、巡回群 $C_n$ による離散角度ステップとルート系の無次元な対称性（角度比・配置構造）のみを可視化する。
 * **本ツールで確認・検証可能な項目（機能一覧）：**
-  * **ルート系の自動検出と発光切り取り（Auto-Glow）：** 2D射影上に現れる $G_2, A_2, A_4/H_3, BC_4, D_4, F_4$ の各対称断面をリアルタイムに検出し、発光（ $P_1$ の窓）と暗転した背景（$P_2$ のアポトーシス）として分離可視化する。
+  * **ルート系の自動検出と発光切り取り（Auto-Glow）：** 2D射影上に現れる $G_2, A_2, A_4/H_3, BC_4, D_4, F_4$ の各対称断面をリアルタイムに検出し、発光（ $P_1$ の窓）と暗転した背景（ $P_2$ のアポトーシス）として分離可視化する。
   * **$D_4 \to G_2$ 階層の同時発光（Dual Glow）：** `D₄+G₂` モードにより、3重対称性（トライアリティ）の源泉である $D_4$ と、その折りたたみ影である12位相の二重正六角形 $G_2$ の包含関係を同時に確認できる。
   * **12本のクリフォード平行ファイバー（ホップ束の離散分解）：** 600胞体（ $H_4$）の120頂点を、位数10の四元数回転によって互いに交わらない12本の閉じた大円（10頂点×12本）へ完全に分解・色分け表示する。
   * **教科書的ホップ構造（Hopf View）：** 1本のファイバーを立体射影の北極および画面の縦軸（Y軸）に厳密に揃え、`3D Y-Axis` 回転のもとで「中央を貫く1本の軸（直線）と、その周囲をドーナツ状の真円として公転する11本のリング」を観察できる。
