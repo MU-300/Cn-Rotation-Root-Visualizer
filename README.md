@@ -7,8 +7,9 @@
 > This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.
 
 This repository covers the **[Axis ($D_4$) and Observation Point ($G_2$: origin via octonionic automorphism)]** within the overall structure of this framework shown in the tree below. Specifically, it presents an interactive visualizer ([`600cell_cn_rotation_g2.html`](https://mu-300.github.io/Cn-Rotation-Root-Visualizer/600cell_cn_rotation_g2.html)) and its verification process, scanning polytopes—beginning with the 4D 600-cell ($H_4$: 120 vertices, 720 edges)—and 3D root systems ($D_3$ cuboctahedron and Stella octangula) using discrete rotational steps (frame rates) governed by the cyclic group $C_n$ rather than continuous time, to automatically detect and glow-highlight embedded root-system symmetries ($G_2, A_2, A_4 / H_3, BC_4, D_4, F_4$).
-```text
+
 [Global Skeletal Structure]
+```text
 Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vertices)
 │
 ├── Orthogonal Projection & Decomposition (P₁ + P₂ = 1, P₁P₂ = 0)
