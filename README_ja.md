@@ -11,35 +11,6 @@
 ## Architecture Tree / 全体構造
 
 ```text
-[Global Skeletal Structure]
-Octonionic Integer System: 0-integers (Octavians / E₈ Gosset Lattice, 240 vertices)
-│
-├── Orthogonal Projection & Decomposition (P₁ + P₂ = 1, P₁P₂ = 0)
-│
-├── [P₁ Side] 600-cell H₄ (120 vertices / Base scale × 1)
-│   └── 24-cell [F₄ / D₄] × 5 sets
-│
-└── [P₂ Side] 600-cell H₄ (120 vertices / Golden ratio scale × φ)
-    └── 24-cell [F₄ / D₄] × 5 sets
-
-        │
-        ▼ [Axis] Common hinge unifying both sides (P₁ / P₂)
-        D₄ (Triality: symmetry axis folding three directions equally)
-        │
-        ▼ [Observation Point] Metric-free cutout window (Cn-Rotation-Root-Visualizer)
-        G₂ (30°-offset double hexagon: minimal window where phase difference appears purely via angle / origin via octonionic automorphism Aut(𝕆))
-        │
-        ▼ [Phenomenological Side] Projection descent & discrete Cₙ convergence (Cn-Slit-Scattering-Visualizer, etc.)
-        ├── P₁ Only (1-Node / Spatial Side)
-        │   └── Single-slit diffraction (convergence to sinc²), classical / 1-node bound |S| ≤ 2
-        │
-        ├── P₁ & P₂ Interference (2-Node / Correlation Side)
-        │   └── Projection descent of interference; CHSH violation via phase coherence (2 < |S| ≤ 2√2)
-        │
-        └── F₄ → A₄ (Structure Side)
-            └── Landing in phenomenal structure (5-fold symmetry, matter / molecular structure, etc.)
-
-
 ## 全体構造
 
 【全体骨格構造】
